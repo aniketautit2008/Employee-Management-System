@@ -27,20 +27,8 @@ The application consists of the following classes:
 
 **MySQL Connector library:** Add the `mysql-connector-java-8.0.22.jar` file to your classpath. This library is required to establish a connection with the MySQL database using JDBC.
 
-# How to run the application : 
-1. Clone the repository to your local machine.
-2. Open the project in an IDE such as Eclipse or IntelliJ.
-3. Build and run the project run `window.java` file.
-4. The application will open in a new window. Follow the prompts to add, delete, update, or display employees.
 
-# Demo :
-Demo Of this Project is Uploaded on Youtube. <br/>
-Click Here 👉 [Youtube Link](https://youtu.be/8Mv5mN37nJM)
 
-## Note :
-This application is just a basic example of how to build an employee management system using Java Swing. You can modify and expand upon the code to add additional features and functionality as needed.
-
-## Author : Prathamesh Dhande
 
 
 
